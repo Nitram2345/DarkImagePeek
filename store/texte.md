@@ -8,6 +8,8 @@ Texte für Chrome Web Store und addons.mozilla.org (AMO). Bei Änderungen im Sto
 - **Kurzbeschreibung** (aus `manifest.json`): Dunkle Bilder auf Webseiten live aufhellen: Gamma, Helligkeit und Kontrast.
 - **Beschreibung:**
   > Dunkle Bilder auf Webseiten live aufhellen: Gamma, Helligkeit und Kontrast per Regler. Ideal für zu dunkle Produktfotos in Online-Shops. „Magic“ setzt mit einem Klick eine bewährte Einstellung. Wirkt auf Bilder und Videos, auch nachgeladene. Keine Datensammlung.
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/darkimagepeek/pghefdbbbgmhgfhlfelagjlabgohhomf
+- **Firefox Add-ons (AMO):** https://addons.mozilla.org/de/firefox/addon/darkimagepeek/
 - **Homepage:** https://nitram2345.github.io/DarkImagePeek/
 - **Support:** https://github.com/Nitram2345/DarkImagePeek/issues
 - **Lizenz:** GPL-3.0
